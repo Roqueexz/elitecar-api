@@ -1,14 +1,14 @@
 {
   "name": "elitecar-api",
   "version": "1.0.0",
-  "description": "",
+  "description": "O **Projeto EliteCar** tem como objetivo **digitalizar e otimizar o gerenciamento de estoque de veículos** da concessionária **EliteCar**, uma empresa em expansão que comercializa carros novos e seminovos.  \r Atualmente, a empresa enfrenta dificuldades devido ao uso de planilhas e formulários manuais, resultando em atrasos, inconsistências e falhas de comunicação entre os setores.",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "npx tsc"
   },
   "keywords": [],
-  "author": "Prof. Renato Oliveira",
+  "author": "Pedro Roque ",
   "license": "ISC",
   "type": "module",
   "devDependencies": {
@@ -21,6 +21,16 @@
   },
   "dependencies": {
     "cors": "^2.8.5",
-    "express": "^5.1.0"
-  }
+    "express": "^5.1.0",
+    "prompt-sync": "^4.2.0",
+    "typescript-require": "^0.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Roqueexz/elitecar-api.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Roqueexz/elitecar-api/issues"
+  },
+  "homepage": "https://github.com/Roqueexz/elitecar-api#readme"
 }
